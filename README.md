@@ -103,4 +103,4 @@ Os aplicativos de distribuição são desenvolvidos em:
 
 ## Licença
 
-Consulte o arquivo `LICENSE` [Consultar](https://github.com/Abecaz-Corporation-EN/Jdb/blob/main/LICENSE")
+Consulte o arquivo `LICENSE` [Consultar]("https://github.com/Abecaz-Corporation-EN/Jdb/blob/main/LICENSE")
