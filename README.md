@@ -1,5 +1,13 @@
 # Jdb
 
+![Version](https://img.shields.io/badge/version-3.11.0--database-blue)
+![Language](https://img.shields.io/badge/language-Python-yellow)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-green)
+![Windows](https://img.shields.io/badge/Windows-C%2B%2B-blue)
+![Android](https://img.shields.io/badge/Android-Kotlin-brightgreen)
+![Extension](https://img.shields.io/badge/extension-.db--j-orange)
+![Status](https://img.shields.io/badge/status-In%20Development-yellow)
+
 **Jdb 3.11.0-database**
 
 Jdb é uma linguagem voltada para criação, gerenciamento, organização e manipulação de bancos de dados. Possui sintaxe própria e utiliza a extensão `.db-j`.
@@ -103,4 +111,4 @@ Os aplicativos de distribuição são desenvolvidos em:
 
 ## Licença
 
-Consulte o arquivo `LICENSE` [Consultar]("https://github.com/Abecaz-Corporation-EN/Jdb/blob/main/LICENSE")
+Consulte o arquivo `LICENSE` [Consultar o arquivo]("https://github.com/Abecaz-Corporation-EN/Jdb/blob/main/LICENSE")
