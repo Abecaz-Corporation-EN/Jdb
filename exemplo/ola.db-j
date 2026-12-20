@@ -1,0 +1,7 @@
+$Project {
+  "name" = "Jdb"
+    $Configuration {
+      "version" = "3.11.0"
+      "project type" = "Database"
+    }
+}
