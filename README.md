@@ -1,7 +1,7 @@
 # Jdb
 
 ![Version](https://img.shields.io/badge/version-3.11.0--database-blue)
-![Language status](https://img.shields.io/badge/language used-Python-yellow)
+![Language status](https://img.shields.io/badge/language_used-Python-yellow)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-green)
 ![Windows](https://img.shields.io/badge/Windows-C%2B%2B-blue)
 ![Android](https://img.shields.io/badge/Android-Kotlin-brightgreen)
