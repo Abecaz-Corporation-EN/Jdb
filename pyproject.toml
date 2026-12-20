@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jdb"
+version = "3.11.0-database"
+description = "Jdb - Database Programming Language"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Abecáz Corporation EN" }
+]
+
+dependencies = []
+
+[tool.setuptools]
+packages = ["jdb"]
