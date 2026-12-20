@@ -7,6 +7,19 @@
 ![Android](https://img.shields.io/badge/Android-Kotlin-brightgreen)
 ![Extension](https://img.shields.io/badge/extension-.db--j-orange)
 ![Status](https://img.shields.io/badge/status-In%20Development-yellow)
+![Package](https://img.shields.io/badge/package-.pkg--jdatabase-blue)
+![Windows Build](https://img.shields.io/badge/Windows-.exe-0078D6?logo=windows)
+![Android Build](https://img.shields.io/badge/Android-.apk-3DDC84?logo=android)
+![Storage](https://img.shields.io/badge/Storage-VaultCore-purple)
+![Workflow](https://img.shields.io/badge/Workflow-FlowGrid-orange)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)
+![Organization](https://img.shields.io/badge/Organization-Abecaz_Corporation_EN-181717?logo=github)
+
+## Perfil e organização
+
+[![GitHub Profile](https://img.shields.io/badge/Profile-Tarzarov588-181717?style=flat&logo=github)](https://github.com/Tarzarov588)
+
+[![Organization](https://img.shields.io/badge/Organization-Abecaz--Corporation--EN-181717?style=flat&logo=github)](https://github.com/Abecaz-Corporation-EN)
 
 **Jdb 3.11.0-database**
 
