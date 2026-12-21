@@ -613,7 +613,7 @@ int JDB_CALL JdbCreateFile(const wchar_t* path)
     if (!path)
         return JDB_INVALID_ARGUMENT;
 
-    std::ofstream file(fs::path(path));
+    std::ofstream file{fs::path(path)};
 
     return file
         ? JDB_OK
@@ -1659,7 +1659,7 @@ int JDB_CALL JdbConfigLoad(const wchar_t* path)
     if (!path)
         return JDB_INVALID_ARGUMENT;
 
-    std::wifstream file(fs::path(path));
+    std::wifstream file{fs::path(path)};
 
     if (!file)
         return JDB_NOT_FOUND;
@@ -1695,7 +1695,7 @@ int JDB_CALL JdbConfigSave(const wchar_t* path)
     if (!path)
         return JDB_INVALID_ARGUMENT;
 
-    std::wofstream file(fs::path(path));
+    std::wofstream file{fs::path(path)};
 
     if (!file)
         return JDB_ACCESS_DENIED;
