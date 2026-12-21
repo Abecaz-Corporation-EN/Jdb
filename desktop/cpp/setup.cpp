@@ -7,6 +7,7 @@
 #include <commctrl.h>
 #include <filesystem>
 #include <string>
+#include <shlobj.h>
 
 #pragma comment(lib, "wininet.lib")
 #pragma comment(lib, "shell32.lib")
