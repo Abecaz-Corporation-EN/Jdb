@@ -13,6 +13,7 @@ cmake-build-*/
 *.o
 *.obj
 *.dll
+!desktop/libsrcs/libsrc.dll
 *.so
 *.a
 *.lib
