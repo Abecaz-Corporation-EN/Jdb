@@ -1912,22 +1912,58 @@ int JDB_CALL JdbDatabaseExecute(const wchar_t* statement)
     if (!statement)
         return JDB_INVALID_ARGUMENT;
 
+    int required = WideCharToMultiByte(
+        CP_UTF8,
+        0,
+        statement,
+        -1,
+        nullptr,
+        0,
+        nullptr,
+        nullptr
+    );
+
+    if (required <= 0)
+        return JDB_ERROR;
+
+    std::string utf8Statement(
+        static_cast<size_t>(required),
+        '\0'
+    );
+
+    if (WideCharToMultiByte(
+        CP_UTF8,
+        0,
+        statement,
+        -1,
+        utf8Statement.data(),
+        required,
+        nullptr,
+        nullptr
+    ) <= 0)
+    {
+        return JDB_ERROR;
+    }
+
     char* errorMessage = nullptr;
 
-    int result = sqlite3_exec16(
+    int result = sqlite3_exec(
         g_database,
-        statement,
+        utf8Statement.c_str(),
         nullptr,
         nullptr,
         &errorMessage
     );
 
-    if (errorMessage)
-        sqlite3_free(errorMessage);
+    if (result != SQLITE_OK)
+    {
+        if (errorMessage)
+            sqlite3_free(errorMessage);
 
-    return result == SQLITE_OK
-        ? JDB_OK
-        : JDB_ERROR;
+        return JDB_ERROR;
+    }
+
+    return JDB_OK;
 }
 
 int JDB_CALL JdbDatabaseIsOpen()
