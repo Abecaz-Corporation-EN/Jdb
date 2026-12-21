@@ -4,11 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jdb"
-version = "3.11.0-database"
+version = "3.11.0"
 description = "Jdb - Database Programming Language"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
+
 authors = [
     { name = "Abecáz Corporation EN" }
 ]
@@ -16,4 +17,8 @@ authors = [
 dependencies = []
 
 [tool.setuptools]
-packages = ["jdb"]
+package-dir = {"" = "src"}
+py-modules = ["main"]
+
+[project.scripts]
+jdb = "main:main"
